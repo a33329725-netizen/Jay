@@ -63,10 +63,10 @@ const LibraryPage = () => {
             <div>
               <p className="text-white text-sm font-medium mb-2">Playlist</p>
               <h1 className="text-white text-6xl font-bold mb-6">{selectedPlaylist.name}</h1>
-              <p className="text-[#b3b3b3] text-sm mb-2">{selectedPlaylist.description}</p>
+              <p className="text-[#b3b3b3] text-sm mb-2">{selectedPlaylist.description || 'Your favorite tracks'}</p>
               <div className="flex items-center gap-2 text-sm">
                 <span className="text-white font-bold">Spotify</span>
-                <span className="text-[#b3b3b3]">• {selectedPlaylist.tracks || tracks.length} songs</span>
+                <span className="text-[#b3b3b3]">• {tracks.length} songs</span>
               </div>
             </div>
           </div>
@@ -76,13 +76,13 @@ const LibraryPage = () => {
             <button className="w-14 h-14 bg-[#1db954] rounded-full flex items-center justify-center hover:scale-105 hover:bg-[#1ed760] transition-all shadow-lg">
               <Play size={28} className="text-black fill-black ml-1" />
             </button>
-            <button className="text-[#b3b3b3] hover:text-white transition-colors">
+            <button className="text-[#b3b3b3] hover:text-white transition-colors hover:scale-105">
               <Heart size={32} />
             </button>
           </div>
 
           {/* Track List Header */}
-          <div className="grid grid-cols-[16px_4fr_3fr_2fr_1fr] gap-4 px-4 py-2 border-b border-[#282828] text-[#b3b3b3] text-sm mb-2">
+          <div className="grid grid-cols-[16px_4fr_3fr_2fr_minmax(80px,1fr)] gap-4 px-4 py-2 border-b border-[#282828] text-[#b3b3b3] text-sm mb-2">
             <span>#</span>
             <span>Title</span>
             <span>Album</span>
@@ -95,18 +95,18 @@ const LibraryPage = () => {
             {tracks.map((track, index) => (
               <div
                 key={track.id}
-                className="grid grid-cols-[16px_4fr_3fr_2fr_1fr] gap-4 px-4 py-2 rounded-md hover:bg-[#ffffff1a] group cursor-pointer items-center"
+                className="grid grid-cols-[16px_4fr_3fr_2fr_minmax(80px,1fr)] gap-4 px-4 py-2 rounded-md hover:bg-[#ffffff1a] group cursor-pointer items-center"
               >
                 <span className="text-[#b3b3b3] group-hover:hidden">{index + 1}</span>
                 <Play size={14} className="hidden group-hover:block text-white fill-white" />
-                <div className="flex items-center gap-3">
-                  <img src={track.image} alt={track.name} className="w-10 h-10 rounded" />
-                  <div>
-                    <p className="text-white font-medium hover:underline cursor-pointer">{track.name}</p>
-                    <p className="text-[#b3b3b3] text-sm hover:underline cursor-pointer hover:text-white">{track.artist}</p>
+                <div className="flex items-center gap-3 min-w-0">
+                  <img src={track.image} alt={track.name} className="w-10 h-10 rounded flex-shrink-0" />
+                  <div className="min-w-0">
+                    <p className="text-white font-medium truncate hover:underline cursor-pointer">{track.name}</p>
+                    <p className="text-[#b3b3b3] text-sm truncate hover:underline cursor-pointer hover:text-white">{track.artist}</p>
                   </div>
                 </div>
-                <span className="text-[#b3b3b3] text-sm hover:underline cursor-pointer hover:text-white">{track.album}</span>
+                <span className="text-[#b3b3b3] text-sm truncate hover:underline cursor-pointer hover:text-white">{track.album}</span>
                 <span className="text-[#b3b3b3] text-sm">5 days ago</span>
                 <span className="text-[#b3b3b3] text-sm text-right">{track.duration}</span>
               </div>
