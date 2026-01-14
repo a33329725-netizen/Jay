@@ -14,7 +14,7 @@ import {
 } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
-import { writeAPI } from '../../../utils/api';
+import { writeAPI } from '../../utils/api';
 
 const WRITING_MODES = [
   { id: 'blog', label: 'Blog Post', icon: 'newspaper-outline', color: '#667eea' },
