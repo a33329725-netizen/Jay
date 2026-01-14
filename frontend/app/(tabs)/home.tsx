@@ -11,7 +11,7 @@ import {
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
 import * as Animatable from 'react-native-animatable';
-import ChatBot from '../../../components/ChatBot';
+import ChatBot from '../../components/ChatBot';
 
 const { width } = Dimensions.get('window');
 
