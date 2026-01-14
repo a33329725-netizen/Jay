@@ -1,34 +1,147 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+.App {
+  min-height: 100vh;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+/* Gradient mesh background for landing page */
+.gradient-mesh {
+  background: 
+    radial-gradient(ellipse at 20% 20%, hsl(265 89% 66% / 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 80%, hsl(190 90% 50% / 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, hsl(320 80% 60% / 0.05) 0%, transparent 50%);
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+/* Button glow effect */
+.btn-glow {
+  position: relative;
+  overflow: hidden;
 }
 
-.App-link {
-    color: #61dafb;
+.btn-glow::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(90deg, hsl(265 89% 66%), hsl(190 90% 50%), hsl(265 89% 66%));
+  background-size: 200% 100%;
+  animation: shimmer 2s linear infinite;
+  border-radius: inherit;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.btn-glow:hover::before {
+  opacity: 1;
+}
+
+/* Image card hover overlay */
+.image-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.image-card .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 50%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.image-card:hover .overlay {
+  opacity: 1;
+}
+
+.image-card:hover img {
+  transform: scale(1.05);
+}
+
+.image-card img {
+  transition: transform 0.5s ease;
+}
+
+/* Prompt input styling */
+.prompt-input {
+  font-family: "JetBrains Mono", monospace;
+}
+
+/* Progress bar animation */
+.progress-bar {
+  background: linear-gradient(90deg, hsl(265 89% 66%), hsl(190 90% 50%));
+  background-size: 200% 100%;
+  animation: shimmer 1.5s linear infinite;
+}
+
+/* Sidebar styles */
+.sidebar-item {
+  transition: all 0.2s ease;
+}
+
+.sidebar-item:hover {
+  background: hsl(240 5% 15% / 0.5);
+}
+
+.sidebar-item.active {
+  background: hsl(265 89% 66% / 0.1);
+  border-right: 2px solid hsl(265 89% 66%);
+}
+
+/* Card hover effect */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Loading skeleton */
+.skeleton {
+  background: linear-gradient(90deg, hsl(240 5% 15%) 25%, hsl(240 5% 20%) 50%, hsl(240 5% 15%) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Style chips */
+.style-chip {
+  transition: all 0.2s ease;
+}
+
+.style-chip:hover {
+  background: hsl(265 89% 66% / 0.2);
+  border-color: hsl(265 89% 66%);
+}
+
+.style-chip.selected {
+  background: hsl(265 89% 66%);
+  color: white;
+  border-color: hsl(265 89% 66%);
+}
+
+/* Masonry grid for gallery */
+.masonry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .masonry-grid {
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  }
+}
+
+/* Toast customization */
+.sonner-toast {
+  background: hsl(240 10% 6%) !important;
+  border: 1px solid hsl(240 5% 20%) !important;
+}
+
+/* PWA install prompt */
+.pwa-prompt {
+  position: fixed;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
 }
