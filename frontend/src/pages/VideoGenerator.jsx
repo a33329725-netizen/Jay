@@ -411,7 +411,7 @@ export const VideoGenerator = () => {
                       <h3 className="font-heading font-semibold text-lg mb-2">Creating your video...</h3>
                       <p className="text-muted-foreground mb-6 text-center max-w-md">
                         Video generation takes 2-10 minutes depending on duration and quality.
-                        Please don't close this page.
+                        Please do not close this page.
                       </p>
                       <div className="w-full max-w-md">
                         <Progress value={progress} className="h-2" />
