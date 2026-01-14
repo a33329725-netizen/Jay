@@ -11,7 +11,7 @@ import {
 } from 'react-native';
 import { LinearGradient } from 'expo-linear-gradient';
 import { Ionicons } from '@expo/vector-icons';
-import { dataAPI } from '../../../utils/api';
+import { dataAPI } from '../../utils/api';
 
 const { width } = Dimensions.get('window');
 
