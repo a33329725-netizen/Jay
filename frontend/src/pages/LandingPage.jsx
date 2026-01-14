@@ -18,27 +18,27 @@ import {
 
 const showcaseImages = [
   {
-    url: "https://images.pexels.com/photos/3389817/pexels-photo-3389817.jpeg?auto=compress&cs=tinysrgb&w=800",
+    url: "https://images.pexels.com/photos/3389817/pexels-photo-3389817.jpeg?auto=compress&cs=tinysrgb&w=600",
     prompt: "Cyberpunk city at night"
   },
   {
-    url: "https://images.pexels.com/photos/2128042/pexels-photo-2128042.jpeg?auto=compress&cs=tinysrgb&w=800",
+    url: "https://images.pexels.com/photos/2128042/pexels-photo-2128042.jpeg?auto=compress&cs=tinysrgb&w=600",
     prompt: "Neon light tunnels"
   },
   {
-    url: "https://images.pexels.com/photos/8108092/pexels-photo-8108092.jpeg?auto=compress&cs=tinysrgb&w=800",
+    url: "https://images.pexels.com/photos/8108092/pexels-photo-8108092.jpeg?auto=compress&cs=tinysrgb&w=600",
     prompt: "Futuristic technology"
   },
   {
-    url: "https://images.pexels.com/photos/1629236/pexels-photo-1629236.jpeg?auto=compress&cs=tinysrgb&w=800",
+    url: "https://images.pexels.com/photos/1629236/pexels-photo-1629236.jpeg?auto=compress&cs=tinysrgb&w=600",
     prompt: "Abstract colorful art"
   },
   {
-    url: "https://images.pexels.com/photos/2693212/pexels-photo-2693212.jpeg?auto=compress&cs=tinysrgb&w=800",
+    url: "https://images.pexels.com/photos/2693212/pexels-photo-2693212.jpeg?auto=compress&cs=tinysrgb&w=600",
     prompt: "Fantasy landscape"
   },
   {
-    url: "https://images.pexels.com/photos/3617500/pexels-photo-3617500.jpeg?auto=compress&cs=tinysrgb&w=800",
+    url: "https://images.pexels.com/photos/3617500/pexels-photo-3617500.jpeg?auto=compress&cs=tinysrgb&w=600",
     prompt: "Space nebula"
   },
 ];
