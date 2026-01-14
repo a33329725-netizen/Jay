@@ -33,8 +33,7 @@
           "resizeMode": "contain",
           "backgroundColor": "#667eea"
         }
-      ],
-      "expo-linear-gradient"
+      ]
     ],
     "experiments": {
       "typedRoutes": true
