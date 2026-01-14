@@ -13,7 +13,7 @@ export const playlists = [
     id: 2,
     name: "RapCaviar",
     description: "New music from Drake, Travis Scott and Lil Baby.",
-    image: "https://images.unsplash.com/photo-1571609860754-01a5c2c2c048?w=300&h=300&fit=crop",
+    image: "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=300&h=300&fit=crop&q=80",
     tracks: 50,
     type: "playlist"
   },
