@@ -31,9 +31,10 @@
           "image": "./assets/images/splash-icon.png",
           "imageWidth": 200,
           "resizeMode": "contain",
-          "backgroundColor": "#000"
+          "backgroundColor": "#667eea"
         }
-      ]
+      ],
+      "expo-linear-gradient"
     ],
     "experiments": {
       "typedRoutes": true
